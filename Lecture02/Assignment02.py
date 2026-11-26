@@ -1,4 +1,4 @@
-cabin = input("Enter cabin class (LUX, A, B, C): ")
+cabin = input("Enter cabin class (LUX, A, B, C): ").upper()
 
 if cabin == "LUX":
     print("Upper-desk cabin with a balcony. ")

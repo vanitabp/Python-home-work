@@ -9,3 +9,10 @@ for i in range(number):
     print("Dice: ", dice)
     total = total + dice
 print("Sum of dice: ", total)
+
+
+
+
+
+
+

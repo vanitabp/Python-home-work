@@ -4,7 +4,7 @@ hemoglobin = float(input("Enter your hemoglobin level (g/L): "))
 if gender == "F":
     if hemoglobin < 117:
         print("Hemoglobin is low.")
-    elif hemoglobin > 155:
+    elif hemoglobin <= 155:
         print("Hemoglobin is high.")
     else:
         print("Hemoglobin is normal.")
@@ -12,7 +12,7 @@ if gender == "F":
 elif gender == "M":
     if hemoglobin < 134:
        print("Hemoglobin is low.")
-    elif hemoglobin > 167:
+    elif hemoglobin <= 167:
         print("Hemoglobin is high.")
     else:
         print("Hemoglobin is normal.")
